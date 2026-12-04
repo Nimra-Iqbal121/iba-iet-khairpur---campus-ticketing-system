@@ -1,0 +1,6 @@
+{
+  "name": "IBA IET Khairpur — Campus Ticketing System",
+  "description": "Campus shuttle and event ticketing portal for IBA IET Khairpur with CMS ID and university email primary-key booking, user profiles, real-time payment checkout, and downloadable QR e-tickets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

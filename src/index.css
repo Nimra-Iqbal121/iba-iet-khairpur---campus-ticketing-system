@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAF3EC;
+    color: #2D1B24;
+    color-scheme: light;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Warm Pink & Beige dotted canvas matching the SIBA IET KHP Event Portal layout */
+.siba-portal-canvas {
+  background-color: #FAF3EC;
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(235, 130, 168, 0.19) 0%, transparent 42%),
+    radial-gradient(circle at 88% 82%, rgba(226, 178, 146, 0.24) 0%, transparent 46%),
+    radial-gradient(rgba(176, 118, 138, 0.22) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 26px 26px;
+  background-attachment: fixed;
+}
+
+.siba-card {
+  background-color: #FFFDFB;
+  border: 1px solid #EAD7CB;
+  box-shadow: 0 12px 32px -18px rgba(120, 50, 78, 0.18);
+}
+
+.siba-featured-gradient {
+  background: linear-gradient(120deg, #C83E70 0%, #DF6891 52%, #E6B196 100%);
+}
+
+.siba-card-banner-general {
+  background: linear-gradient(125deg, #D04879 0%, #E785A4 58%, #EBC2A4 100%);
+}
+
+.siba-card-banner-seminar {
+  background: linear-gradient(125deg, #BE3D6B 0%, #DC7296 55%, #E7B99D 100%);
+}
+
+.siba-card-banner-competition {
+  background: linear-gradient(125deg, #C9527A 0%, #E08BA5 52%, #DEC3A5 100%);
+}
+
+.siba-card-banner-cultural {
+  background: linear-gradient(125deg, #B93A68 0%, #D9688E 52%, #E8B18E 100%);
+}
+
+.siba-input {
+  background-color: #FFF9F5;
+  border: 1px solid #E3C9BC;
+  color: #2D1B24;
+  transition: border-color 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+
+.siba-input::placeholder {
+  color: #9C7D87;
+}
+
+.siba-input:focus {
+  outline: none;
+  background-color: #FFFFFF;
+  border-color: #D64576;
+  box-shadow: 0 0 0 3px rgba(214, 69, 118, 0.16);
+}
+
+.siba-btn-primary {
+  background: linear-gradient(135deg, #D64576 0%, #E05A8A 100%);
+  color: #FFFFFF;
+  box-shadow: 0 6px 16px -6px rgba(196, 52, 102, 0.45);
+  transition: filter 140ms ease, transform 140ms ease, box-shadow 140ms ease;
+}
+
+.siba-btn-primary:hover:not(:disabled) {
+  filter: brightness(0.95);
+  box-shadow: 0 8px 20px -6px rgba(196, 52, 102, 0.55);
+}
+
+.siba-btn-secondary {
+  background-color: #FDF5EE;
+  border: 1px solid #E2C7B9;
+  color: #3A222D;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.siba-btn-secondary:hover:not(:disabled) {
+  background-color: #FBE9F0;
+  border-color: #DBA2B7;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .siba-portal-canvas {
+    background: #FFFFFF !important;
+  }
+}
